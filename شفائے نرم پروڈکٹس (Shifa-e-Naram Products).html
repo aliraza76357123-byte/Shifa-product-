@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شفائے نرم پروڈکٹس | Shifa-e-Naram Natural Products</title>
+  
+  <!-- Google Fonts for Urdu Nastaliq & English Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #fffdf7;
+      --cream: #fbf2de;
+      --ink: #20321f;
+      --ink-soft: #4d5a45;
+      --gold: #b8862a;
+      --gold-deep: #8a6218;
+      --gold-light: #e9c877;
+      --green: #0f5c4c;
+      --green-deep: #0a4237;
+      --line: #e7d9b4;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .urdu { font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif; }
+    .eng { font-family: 'Poppins', sans-serif; }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+
+    .wrap { max-width: 1180px; margin-inline: auto; padding-inline: 18px; }
+
+    /* Header Styles */
+    header.site {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(255, 253, 247, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; padding-block: 10px;
+    }
+    .brandmark { display: flex; align-items: center; gap: 12px; }
+    .brandmark img {
+      height: 48px; width: 48px; object-fit: cover;
+      border-radius: 12px; border: 1px solid var(--gold-light);
+    }
+    .brandmark .names { display: flex; flex-direction: column; line-height: 1.2; }
+    .brandmark .ur-name { font-size: 1.35rem; color: var(--green-deep); font-weight: 700; }
+    .brandmark .en-name {
+      font-family: 'Poppins', sans-serif; font-size: 0.65rem;
+      letter-spacing: 0.14em; color: var(--gold-deep); font-weight: 600;
+    }
+    .hdr-cta {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--green); color: #fff;
+      border: 1px solid var(--green-deep);
+      border-radius: 999px; padding: 10px 18px;
+      font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 0.85rem;
+      white-space: nowrap;
+      box-shadow: 0 3px 0 var(--green-deep);
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+    .hdr-cta:hover { background: var(--green-deep); }
+    .hdr-cta:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--green-deep); }
+    .hdr-cta svg { width: 17px; height: 17px; flex: none; }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(130% 90% at 18% 0%, var(--gold-light) 0%, transparent 55%),
+        linear-gradient(180deg, var(--cream) 0%, var(--paper) 100%);
+      overflow: hidden;
+    }
+    .hero-inner {
+      padding-block: 44px 36px;
+      display: grid; grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px; align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Poppins', sans-serif; font-size: 0.7rem; letter-spacing: 0.12em;
+      color: var(--gold-deep); background: #fff; border: 1px solid var(--line);
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; font-weight: 600;
+    }
+    .hero h1 { font-size: 2.6rem; line-height: 1.45; margin: 0 0 16px; color: var(--green-deep); }
+    .hero h1 span { color: var(--gold-deep); }
+    .hero p.sub {
+      font-size: 1.1rem; color: var(--ink-soft); line-height: 2.1;
+      max-width: 48ch; margin: 0 0 26px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 13px 24px; border-radius: 12px;
+      font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 0.92rem;
+      border: 1px solid transparent; cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn svg { width: 19px; height: 19px; flex: none; }
+    .btn-primary {
+      background: var(--green); color: #fff;
+      border-color: var(--green-deep); box-shadow: 0 3px 0 var(--green-deep);
+    }
+    .btn-primary:hover { background: var(--green-deep); }
+    .btn-primary:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--green-deep); }
+    .btn-outline { background: #fff; color: var(--gold-deep); border-color: var(--gold); }
+    .btn-outline:hover { background: var(--cream); }
+
+    .hero-photo {
+      position: relative; border-radius: 22px; overflow: hidden;
+      border: 2px solid var(--line);
+      box-shadow: 0 20px 42px -20px rgba(30, 30, 10, 0.45);
+      aspect-ratio: 4/3;
+      background: var(--cream);
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-photo-tag {
+      position: absolute; bottom: 14px; inset-inline-start: 14px;
+      background: rgba(255, 253, 247, 0.94); border: 1px solid var(--gold);
+      border-radius: 10px; padding: 7px 14px; font-size: 0.85rem;
+      color: var(--green-deep); font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Trust Strip */
+    .trust { border-block: 1px solid var(--line); background: var(--cream); }
+    .trust-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding-block: 20px; }
+    .trust-item { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+    .trust-item .ico {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--green); border: 2px solid var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 10px rgba(15, 92, 76, 0.15);
+    }
+    .trust-item .ico svg { width: 22px; height: 22px; stroke: #fff; }
+    .trust-item span { font-family: 'Poppins', sans-serif; font-size: 0.78rem; color: var(--ink); font-weight: 600; }
+
+    /* Section Header */
+    .section-head { text-align: center; padding-block: 44px 10px; }
+    .section-head .kicker {
+      font-family: 'Poppins', sans-serif; font-size: 0.72rem; letter-spacing: 0.16em;
+      color: var(--gold-deep); display: block; margin-bottom: 8px; font-weight: 700;
+    }
+    .section-head h2 { font-size: 2rem; color: var(--green-deep); margin: 0; }
+    .section-head p { color: var(--ink-soft); margin: 12px auto 0; max-width: 52ch; line-height: 2; }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;
+      margin-top: 22px;
+    }
+    .filter-btn {
+      background: #fff; border: 1px solid var(--line); color: var(--ink-soft);
+      padding: 6px 16px; border-radius: 999px; cursor: pointer;
+      font-size: 0.9rem; transition: all 0.2s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--green); color: #fff; border-color: var(--green-deep);
+    }
+
+    /* Product Grid */
+    .grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 20px; padding-block: 28px 16px;
+    }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: 20px;
+      padding: 20px 16px 18px; text-align: center;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      gap: 12px; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px -14px rgba(138, 98, 24, 0.45);
+    }
+    .card .photo {
+      width: 116px; height: 116px; border-radius: 50%; overflow: hidden;
+      border: 3px solid var(--gold-light); box-shadow: inset 0 0 0 2px #fff;
+      background: var(--cream);
+    }
+    .card .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .card .badge {
+      font-family: 'Poppins', sans-serif; font-size: 0.65rem; font-weight: 600;
+      color: var(--gold-deep); background: var(--cream);
+      padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line);
+    }
+    .card h3 { font-size: 1.2rem; color: var(--green-deep); margin: 2px 0; line-height: 1.6; }
+    .card .desc { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.7; margin: 0; }
+    .card .order {
+      margin-top: 6px; width: 100%;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--cream); color: var(--gold-deep);
+      border: 1px solid var(--gold); border-radius: 12px;
+      padding: 10px 12px; font-family: 'Poppins', sans-serif; font-size: 0.82rem; font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .card .order svg { width: 15px; height: 15px; }
+    .card .order:hover { background: var(--green); color: #fff; border-color: var(--green-deep); }
+
+    /* Why Us Section */
+    .why { background: var(--green-deep); color: #fdf8ea; margin-block-start: 42px; }
+    .why-inner {
+      padding-block: 48px; display: grid; grid-template-columns: 1fr 1fr;
+      gap: 34px; align-items: center;
+    }
+    .why h2 { font-size: 1.85rem; margin: 0 0 16px; color: #fff; }
+    .why p { line-height: 2.1; opacity: 0.92; margin: 0 0 22px; font-size: 1.02rem; }
+    .why ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+    .why li { display: flex; align-items: center; gap: 12px; font-size: 1.05rem; }
+    .why li .dot {
+      flex: none; width: 26px; height: 26px; border-radius: 50%;
+      background: var(--gold); color: var(--green-deep);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .why li .dot svg { width: 14px; height: 14px; stroke: var(--green-deep); stroke-width: 3; }
+    .why-photo {
+      border-radius: 20px; overflow: hidden;
+      border: 2px solid rgba(233, 200, 119, 0.35);
+      aspect-ratio: 4/3;
+    }
+    .why-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* CTA Section */
+    .order-cta { padding-block: 52px; text-align: center; }
+    .order-cta h2 { font-size: 1.85rem; color: var(--green-deep); margin: 0 0 12px; }
+    .order-cta p { color: var(--ink-soft); margin: 0 0 20px; line-height: 2; }
+    .order-cta .num {
+      font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.4rem;
+      letter-spacing: 0.04em; color: var(--gold-deep); margin-bottom: 24px; display: block;
+    }
+
+    /* Footer */
+    footer { background: var(--cream); border-top: 1px solid var(--line); padding-block: 26px; }
+    .foot-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .foot-brand { display: flex; align-items: center; gap: 10px; }
+    .foot-brand img { height: 38px; width: 38px; border-radius: 8px; object-fit: cover; }
+    .foot-brand span { font-size: 1.15rem; color: var(--green-deep); font-weight: 700; }
+    footer .meta { font-family: 'Poppins', sans-serif; font-size: 0.78rem; color: var(--ink-soft); font-weight: 500; }
+
+    /* Floating WhatsApp Button */
+    .fab {
+      position: fixed; bottom: 20px; inset-inline-end: 20px; z-index: 40;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: #1ea851; border: 2px solid #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 10px 24px -6px rgba(15, 92, 76, 0.65);
+      transition: transform 0.2s ease;
+    }
+    .fab:hover { transform: scale(1.07); }
+    .fab svg { width: 30px; height: 30px; fill: #fff; }
+
+    /* Responsive Adjustments */
+    @media (max-width: 860px) {
+      .hero-inner { grid-template-columns: 1fr; padding-block: 30px 24px; }
+      .hero h1 { font-size: 2.15rem; }
+      .hero-photo { order: -1; }
+      .why-inner { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-row { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
+    }
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .card { padding: 14px 10px; }
+      .card .photo { width: 88px; height: 88px; }
+      .card h3 { font-size: 1.02rem; }
+      .hero h1 { font-size: 1.8rem; }
+      .brandmark .ur-name { font-size: 1.1rem; }
+      .hdr-cta { padding: 8px 13px; font-size: 0.76rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site">
+    <div class="wrap header-row">
+      <a href="#" class="brandmark">
+        <img src="logo.png" onerror="this.src='https://placehold.co/100x100/0f5c4c/e9c877?text=SN'" alt="شفائے نرم لوگو">
+        <div class="names">
+          <span class="ur-name">شفائے نرم</span>
+          <span class="en-name eng">NATURAL PRODUCTS</span>
+        </div>
+      </a>
+      <a class="hdr-cta eng" href="https://wa.me/923032254772?text=%D8%A7%D8%B3%D9%84%D8%A7%D9%85%20%D9%88%D8%B9%D9%84%DB%8C%DA%A9%D9%85%D8%8C%20%D9%85%D8%AC%DA%BE%DB%92%20%D8%B4%D9%81%D8%A7%D8%A6%DB%92%20%D9%86%D8%B1%D9%85%20%D9%BE%D8%B1%D9%88%D8%AF%DA%A9%D9%B9%D8%B3%20%D8%A2%D8%B1%D8%AF%D8%B1%20%DA%A9%D8%B1%D9%86%DB%92%20%DB%81%DB%8C%DA%BA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.697 4.611 1.903 6.49L4 29l7.73-1.86A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.212-4.59 1.104 1.127-4.47-.233-.37A9.77 9.77 0 1 1 25.77 15c0 5.4-4.39 9.8-9.77 9.8zm5.36-7.33c-.294-.147-1.738-.858-2.007-.956-.27-.098-.466-.147-.662.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.44-.515.148-.172.197-.294.295-.49.098-.196.049-.368-.025-.515-.074-.147-.662-1.597-.907-2.188-.239-.574-.482-.497-.662-.506l-.564-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.007-1.03 2.455 0 1.447 1.055 2.846 1.202 3.042.147.196 2.077 3.172 5.034 4.447.703.303 1.252.484 1.68.62.706.224 1.348.192 1.856.117.566-.085 1.738-.711 1.983-1.397.245-.686.245-1.274.172-1.397-.074-.123-.27-.196-.564-.343z"/></svg>
+        واٹس ایپ آرڈر
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow eng">★ SHIFA-E-NARAM PRODUCTS</span>
+        <h1>قدرتی ذائقہ، <span>صحت کی ضمانت</span></h1>
+        <p class="sub">دیسی گھی، خالص شہد، زیتون کا تیل، میوہ جات اور زعفران — سب کچھ خالص، قدرتی اور لیب ٹیسٹڈ۔ اپنے گھر بیٹھے آرڈر کریں، ڈلیوری ملک بھر میں دستیاب ہے۔</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary eng" href="https://wa.me/923032254772?text=%D8%A7%D8%B3%D9%84%D8%A7%D9%85%20%D9%88%D8%B9%D9%84%DB%8C%DA%A9%D9%85%D8%8C%20%D9%85%D8%AC%DA%BE%DB%92%20%D8%B4%D9%81%D8%A7%D8%A6%DB%92%20%D9%86%D8%B1%D9%85%20%D9%BE%D8%B1%D9%88%D8%AF%DA%A9%D9%B9%D8%B3%20%D8%A2%D8%B1%D8%AF%D8%B1%20%DA%A9%D8%B1%D9%86%DB%92%20%DB%81%DB%8C%DA%BA" target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.697 4.611 1.903 6.49L4 29l7.73-1.86A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.212-4.59 1.104 1.127-4.47-.233-.37A9.77 9.77 0 1 1 25.77 15c0 5.4-4.39 9.8-9.77 9.8zm5.36-7.33c-.294-.147-1.738-.858-2.007-.956-.27-.098-.466-.147-.662.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.44-.515.148-.172.197-.294.295-.49.098-.196.049-.368-.025-.515-.074-.147-.662-1.597-.907-2.188-.239-.574-.482-.497-.662-.506l-.564-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.007-1.03 2.455 0 1.447 1.055 2.846 1.202 3.042.147.196 2.077 3.172 5.034 4.447.703.303 1.252.484 1.68.62.706.224 1.348.192 1.856.117.566-.085 1.738-.711 1.983-1.397.245-.686.245-1.274.172-1.397-.074-.123-.27-.196-.564-.343z"/></svg>
+            WhatsApp پر آرڈر کریں
+          </a>
+          <a class="btn btn-outline eng" href="tel:03032254772">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            کال کریں
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="hero_collage.jpg" onerror="this.src='https://placehold.co/800x600/fbf2de/0f5c4c?text=100%25+Pure+Organic+Products'" alt="شفائے نرم کی قدرتی مصنوعات">
+        <span class="hero-photo-tag eng">100% Pure &amp; Natural</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="trust">
+    <div class="wrap trust-row">
+      <div class="trust-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6L4 18a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L15 8V2"/><path d="M8.5 13h7"/></svg></div>
+        <span class="eng">Lab Tested</span>
+      </div>
+      <div class="trust-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c6-3 9-7 9-13V5l-9-3-9 3v4c0 6 3 10 9 13z"/></svg></div>
+        <span class="eng">100% Pure</span>
+      </div>
+      <div class="trust-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+        <span class="eng">Healthy Life</span>
+      </div>
+      <div class="trust-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3z"/></svg></div>
+        <span class="eng">Trusted Quality</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Products Grid -->
+  <main class="wrap">
+    <div class="section-head">
+      <span class="kicker eng">OUR PRODUCTS</span>
+      <h2>شفائے نرم پروڈکٹس</h2>
+      <p>ہر پروڈکٹ خالص، قدرتی اور بغیر کسی ملاوٹ کے — نیچے اپنی پسند کی چیز منتخب کریں اور ایک کلک میں واٹس ایپ پر آرڈر کریں۔</p>
+      
+      <!-- Category Filters -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-cat="all">تمام اشیاء</button>
+        <button class="filter-btn" data-cat="ghee">دیسی گھی و آئل</button>
+        <button class="filter-btn" data-cat="honey">خالص شہد</button>
+        <button class="filter-btn" data-cat="herbal">زعفران و جڑی بوٹیاں</button>
+        <button class="filter-btn" data-cat="dryfruits">میوہ جات</button>
+      </div>
+    </div>
+
+    <div class="grid" id="products"></div>
+  </main>
+
+  <!-- Why Choose Us -->
+  <section class="why">
+    <div class="wrap why-inner">
+      <div class="why-photo">
+        <img src="hero_collage.jpg" onerror="this.src='https://placehold.co/800x600/0a4237/e9c877?text=Shifa-e-Naram+Quality'" alt="شفائے نرم کوالٹی">
+      </div>
+      <div>
+        <h2>شفائے نرم کیوں؟</h2>
+        <p>ہم اپنی ہر پروڈکٹ خود منتخب شدہ ذرائع سے تیار کرواتے ہیں — دیسی گھی گاؤں کے مویشیوں سے، شہد چھوٹی اور بڑی مکھی کے خالص چھتوں سے، اور زعفران و سلاجیت اعلیٰ معیار کے ذرائع سے۔ کوئی ملاوٹ نہیں، صرف خالص قدرتی چیز آپ کے گھر تک۔</p>
+        <ul>
+          <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>لیب ٹیسٹڈ اور تصدیق شدہ خالص پن</li>
+          <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>بغیر کسی کیمیکل یا ملاوٹ کے</li>
+          <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>ملک بھر میں تیز ڈیلیوری</li>
+          <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>واٹس ایپ پر آسان آرڈر</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Order CTA -->
+  <section class="order-cta wrap">
+    <h2>آج ہی آرڈر کریں</h2>
+    <p>کسی بھی پروڈکٹ کی تفصیل، قیمت اور ڈیلیوری کے لیے ابھی ہمیں واٹس ایپ یا کال کریں۔</p>
+    <span class="num eng">📞 <span dir="ltr" style="unicode-bidi:isolate">0303 2254772</span></span>
+    <div>
+      <a class="btn btn-primary eng" href="https://wa.me/923032254772?text=%D8%A7%D8%B3%D9%84%D8%A7%D9%85%20%D9%88%D8%B9%D9%84%DB%8C%DA%A9%D9%85%D8%8C%20%D9%85%D8%AC%DA%BE%DB%92%20%D8%B4%D9%81%D8%A7%D8%A6%DB%92%20%D9%86%D8%B1%D9%85%20%D9%BE%D8%B1%D9%88%D8%AF%DA%A9%D9%B9%D8%B3%20%D8%A2%D8%B1%D8%AF%D8%B1%20%DA%A9%D8%B1%D9%86%DB%92%20%DB%81%DB%8C%DA%BA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.697 4.611 1.903 6.49L4 29l7.73-1.86A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.212-4.59 1.104 1.127-4.47-.233-.37A9.77 9.77 0 1 1 25.77 15c0 5.4-4.39 9.8-9.77 9.8zm5.36-7.33c-.294-.147-1.738-.858-2.007-.956-.27-.098-.466-.147-.662.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.44-.515.148-.172.197-.294.295-.49.098-.196.049-.368-.025-.515-.074-.147-.662-1.597-.907-2.188-.239-.574-.482-.497-.662-.506l-.564-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.007-1.03 2.455 0 1.447 1.055 2.846 1.202 3.042.147.196 2.077 3.172 5.034 4.447.703.303 1.252.484 1.68.62.706.224 1.348.192 1.856.117.566-.085 1.738-.711 1.983-1.397.245-.686.245-1.274.172-1.397-.074-.123-.27-.196-.564-.343z"/></svg>
+        واٹس ایپ کریں
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap foot-row">
+      <div class="foot-brand">
+        <img src="logo.png" onerror="this.src='https://placehold.co/80x80/0f5c4c/e9c877?text=SN'" alt="شفائے نرم لوگو">
+        <span>شفائے نرم پروڈکٹس</span>
+      </div>
+      <div class="meta eng" dir="ltr" style="unicode-bidi:isolate">Furqan Attari &nbsp;·&nbsp; 0303 2254772 &nbsp;·&nbsp; Nationwide Delivery</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fab" href="https://wa.me/923032254772?text=%D8%A7%D8%B3%D9%84%D8%A7%D9%85%20%D9%88%D8%B9%D9%84%DB%8C%DA%A9%D9%85%D8%8C%20%D9%85%D8%AC%DA%BE%DB%92%20%D8%B4%D9%81%D8%A7%D8%A6%DB%92%20%D9%86%D8%B1%D9%85%20%D9%BE%D8%B1%D9%88%D8%AF%DA%A9%D9%B9%D8%B3%20%D8%A2%D8%B1%D8%AF%D8%B1%20%DA%A9%D8%B1%D9%86%DB%92%20%DB%81%DB%8C%DA%BA" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.697 4.611 1.903 6.49L4 29l7.73-1.86A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.212-4.59 1.104 1.127-4.47-.233-.37A9.77 9.77 0 1 1 25.77 15c0 5.4-4.39 9.8-9.77 9.8zm5.36-7.33c-.294-.147-1.738-.858-2.007-.956-.27-.098-.466-.147-.662.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.44-.515.148-.172.197-.294.295-.49.098-.196.049-.368-.025-.515-.074-.147-.662-1.597-.907-2.188-.239-.574-.482-.497-.662-.506l-.564-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.007-1.03 2.455 0 1.447 1.055 2.846 1.202 3.042.147.196 2.077 3.172 5.034 4.447.703.303 1.252.484 1.68.62.706.224 1.348.192 1.856.117.566-.085 1.738-.711 1.983-1.397.245-.686.245-1.274.172-1.397-.074-.123-.27-.196-.564-.343z"/></svg>
+  </a>
+
+  <script>
+    const WA = "923032254772";
+    
+    // Complete Product List with Fallback Placeholders
+    const products = [
+      { 
+        img: "bhains_ghee.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/0f5c4c?text=Desi+Ghee",
+        name: "دیسی گھی بھینس", 
+        cat: "ghee",
+        tag: "100% Pure",
+        desc: "گاؤں کے خالص دودھ سے تیار کردہ دانے دار دیسی گھی"
+      },
+      { 
+        img: "gaye_ghee.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/b8862a?text=Cow+Ghee",
+        name: "گائے کا دیسی گھی", 
+        cat: "ghee",
+        tag: "Organic A2",
+        desc: "ہلکا، زود ہضم اور طاقت سے بھرپور گائے کا خالص گھی"
+      },
+      { 
+        img: "choti_shahad.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/8a6218?text=Berry+Honey",
+        name: "چھوٹی مکھی بیری شہد", 
+        cat: "honey",
+        tag: "Wild Honey",
+        desc: "جنگلی چھوٹی مکھی کا نایاب اور شفا بخش بیری شہد"
+      },
+      { 
+        img: "bari_shahad.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/b8862a?text=Pure+Honey",
+        name: "بڑی مکھی شہد", 
+        cat: "honey",
+        tag: "Raw & Unfiltered",
+        desc: "بغیر کسی ملاوٹ یا چینی کے خالص قدرتی شہد"
+      },
+      { 
+        img: "salajeet.png", 
+        fallback: "https://placehold.co/300x300/20321f/e9c877?text=Salajeet",
+        name: "جسمانی دردوں کے لیے سلاجیت", 
+        cat: "herbal",
+        tag: "Himalayan Grade",
+        desc: "پہاڑوں سے حاصل کردہ خالص آفتابی سلاجیت"
+      },
+      { 
+        img: "olive_oil.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/0f5c4c?text=Olive+Oil",
+        name: "کھانے والا زیتون کا آئل", 
+        cat: "ghee",
+        tag: "Extra Virgin",
+        desc: "کھانا پکانے اور مالش دونوں کے لیے بہترین خالص تیل"
+      },
+      { 
+        img: "dry_fruits.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/8a6218?text=Dry+Fruits",
+        name: "خشک میوہ جات (Dry Fruits)", 
+        cat: "dryfruits",
+        tag: "Premium Quality",
+        desc: "تازہ بادام، اخروٹ، پستہ، کاجو اور انجیر"
+      },
+      { 
+        img: "zafran.png", 
+        fallback: "https://placehold.co/300x300/fbf2de/b8862a?text=Zafran",
+        name: "خالص ایرانی و کشمیری زعفران", 
+        cat: "herbal",
+        tag: "Super Negin",
+        desc: "خوشبودار اور رنگت سے بھرپور اعلیٰ معیار کا زعفران"
+      },
+      { 
+        img: "kalonji_oil.png", 
+        fallback: "https://placehold.co/300x300/20321f/e9c877?text=Kalonji+Oil",
+        name: "خالص کلونجی کا تیل", 
+        cat: "ghee",
+        tag: "Cold Pressed",
+        desc: "کولڈ پریس طریقے سے نکالا گیا خالص کلونجی آئل"
+      }
+    ];
+
+    const gridEl = document.getElementById("products");
+    const waIcon = `<svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.697 4.611 1.903 6.49L4 29l7.73-1.86A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.212-4.59 1.104 1.127-4.47-.233-.37A9.77 9.77 0 1 1 25.77 15c0 5.4-4.39 9.8-9.77 9.8zm5.36-7.33c-.294-.147-1.738-.858-2.007-.956-.27-.098-.466-.147-.662.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.44-.515.148-.172.197-.294.295-.49.098-.196.049-.368-.025-.515-.074-.147-.662-1.597-.907-2.188-.239-.574-.482-.497-.662-.506l-.564-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.007-1.03 2.455 0 1.447 1.055 2.846 1.202 3.042.147.196 2.077 3.172 5.034 4.447.703.303 1.252.484 1.68.62.706.224 1.348.192 1.856.117.566-.085 1.738-.711 1.983-1.397.245-.686.245-1.274.172-1.397-.074-.123-.27-.196-.564-.343z"/></svg>`;
+
+    function renderProducts(filter = "all") {
+      const list = filter === "all" ? products : products.filter(p => p.cat === filter);
+      
+      gridEl.innerHTML = list.map(p => {
+        const msg = encodeURIComponent(`اسلام وعلیکم، مجھے شفائے نرم کی پروڈکٹ "${p.name}" آرڈر کرنی ہے۔ براہ کرم قیمت اور تفصیلات بتا دیں۔`);
+        const link = `https://wa.me/${WA}?text=${msg}`;
+        
+        return `
+          <article class="card">
+            <div style="display:flex; flex-direction:column; align-items:center; gap:8px;">
+              <div class="photo">
+                <img src="${p.img}" onerror="this.onerror=null; this.src='${p.fallback}';" alt="${p.name}" loading="lazy">
+              </div>
+              <span class="badge eng">${p.tag}</span>
+              <h3>${p.name}</h3>
+              <p class="desc">${p.desc}</p>
+            </div>
+            <a class="order" href="${link}" target="_blank" rel="noopener">
+              ${waIcon}
+              <span>واٹس ایپ پر آرڈر کریں</span>
+            </a>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // Category Filter Event Listeners
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProducts(btn.dataset.cat);
+      });
+    });
+
+    // Initial Render
+    renderProducts();
+  </script>
+</body>
+</html>
